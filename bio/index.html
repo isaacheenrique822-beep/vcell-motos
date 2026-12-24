@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voltek · Links</title><meta name="robots" content="noindex"><meta name="theme-color" content="#a8de3a">
+<link rel="icon" href="/img/logo-v-escuro.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#eceee8;color:#111311;font:400 16px/1.5 Archivo,Arial,sans-serif}
+main{width:min(460px,100% - 32px);margin:auto;padding:40px 0;text-align:center}img{max-width:100%}.lg{display:block;margin:0 auto 14px}
+#m{display:block;width:100%;height:270px;padding:10px 0;background:linear-gradient(112deg,transparent 36%,#a8de3a 36.2% 66%,transparent 66.2%);object-fit:contain;margin:14px 0}
+a{display:flex;align-items:center;justify-content:center;min-height:58px;margin:10px 0;background:#fff;color:#111311;text-decoration:none;font-weight:650;font-size:17px;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%)}a.d{background:#111311;color:#fff}a:hover{text-decoration:underline}
+</style>
+</head>
+<body><main>
+<img class="lg" src="/img/logo-v-escuro.webp" alt="" width="74"><img class="lg" src="/img/logo-nome-escuro.webp" alt="Voltek" width="190">
+<img id="m" src="/img/motos/vl-099-vermelha.webp" alt="VL-099 vermelha">
+<a class="d" id="w" target="_blank" rel="noopener">Falar no WhatsApp</a><a href="/?utm_source=instagram#/modelos">Ver todos os modelos</a><a href="/?utm_source=instagram#/s/rotina">Qual é a minha?</a><a href="/?utm_source=instagram#/comparar">Comparar modelos</a><a id="g" target="_blank" rel="noopener" hidden>Como chegar</a>
+</main><script src="/js/data.js"></script><script>
+document.getElementById("w").href="https://wa.me/"+LOJA.whatsapp+"?text="+encodeURIComponent("Olá! Vim pelo Instagram da Voltek e quero saber mais sobre as motos.");
+if(LOJA.mapsUrl){const g=document.getElementById("g");g.href=LOJA.mapsUrl;g.hidden=false}else document.getElementById("g").remove();
+</script></body></html>
